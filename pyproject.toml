@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lesiai-data-sample"
+version = "0.1.0"
+description = "100-row synthetic China business entity sample with E/I/R/S/B fields for field evaluation and pipeline demos."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "LesiAI", email = "hello@lesiai.cn" }]
+keywords = ["china", "business-data", "dataset", "sample", "eirsb", "lesiai", "industry-data"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://www.lesiai.cn/data/"
+Source = "https://github.com/apollozhg/lesiai-data-sample"
+
+[project.scripts]
+lesiai-data-sample = "lesiai_data_sample.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+lesiai_data_sample = ["data/*.jsonl", "data/*.csv"]
