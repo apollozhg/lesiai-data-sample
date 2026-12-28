@@ -19,13 +19,17 @@ PYTHONPATH=src python -m lesiai_data_sample fields
 PYTHONPATH=src python -m lesiai_data_sample show sample-001
 ```
 
-或安装为命令（`pip install -e .`）：
+或克隆后安装为命令（源码安装，无需等 PyPI）：
 
 ```bash
-pip install lesiai-data-sample
+git clone https://github.com/apollozhg/lesiai-data-sample.git
+cd lesiai-data-sample
+pip install -e .
 lesiai-data-sample demo
 lesiai-data-sample list --region 广东 --target-market Europe --format jsonl
 ```
+
+也可以从 [GitHub Releases](https://github.com/apollozhg/lesiai-data-sample/releases) 下载 wheel 后 `pip install lesiai_data_sample-0.1.0-py3-none-any.whl`。
 
 代码中直接加载：
 

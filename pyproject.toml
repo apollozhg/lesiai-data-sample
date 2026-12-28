@@ -21,6 +21,7 @@ dependencies = []
 [project.urls]
 Homepage = "https://www.lesiai.cn/data/"
 Source = "https://github.com/apollozhg/lesiai-data-sample"
+Issues = "https://github.com/apollozhg/lesiai-data-sample/issues"
 
 [project.scripts]
 lesiai-data-sample = "lesiai_data_sample.cli:main"
